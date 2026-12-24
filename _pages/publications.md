@@ -33,7 +33,7 @@ nav_order: 2
 
 **[Benchmarking Test-Time Adaptation under Attack in Vision--Language Models](https://openreview.net/forum?id=kYG2bagDWJ)**  
 Amir Salarpour\*, **Pedram MohajerAnsari**\*, Sima Ranjbari, Mert D. Pesé. <span style="color: #7c3aed;">[equal contribution]</span>  
-International Conference on Learning Representations (ICLR 2027).  
+ICLR 2027.  
 
 **[User Perceptions of Deceptive In-Vehicle Infotainment User Interfaces](https://mpese.com/publication/mohajeransari-2027-ivi/)**  
 **Pedram MohajerAnsari**, Iwinosa Aideyan, Anna Galeano, Arjun Arunasalam, Bart Knijnenburg, Richard Brooks, Mert D. Pesé.  
