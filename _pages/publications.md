@@ -30,6 +30,12 @@ nav_order: 2
 
 ## 2027
 
+
+**[Benchmarking Test-Time Adaptation under Attack in Vision--Language Models](https://openreview.net/forum?id=kYG2bagDWJ)**  
+Amir Salarpour\* [equal contribution], **Pedram MohajerAnsari**\* [equal contribution], Sima Ranjbari, Mert D. Pesé.  
+International Conference on Learning Representations (ICLR 2027).  
+[PDF](https://openreview.net/pdf?id=kYG2bagDWJ)
+
 **[User Perceptions of Deceptive In-Vehicle Infotainment User Interfaces](https://mpese.com/publication/mohajeransari-2027-ivi/)**  
 **Pedram MohajerAnsari**, Iwinosa Aideyan, Anna Galeano, Arjun Arunasalam, Bart Knijnenburg, Richard Brooks, Mert D. Pesé.  
 *NDSS 2027*
@@ -49,7 +55,7 @@ Mohammad Saeid, Amir Salarpour, **Pedram MohajerAnsari**, Mert D. Pesé.
 *ACSAC 2026*
 
 **[GATE: Reliability-Gated Gaussian Evidence Fusion for Training-Free Test-Time Adaptation of Vision-Language Models](https://mpese.com/publication/mohajeransari-2026-gate/)**  
-**Pedram MohajerAnsari**\*, Amir Salarpour\*, Run Wang, Mert D. Pesé.  
+**Pedram MohajerAnsari**\* [equal contribution], Amir Salarpour\* [equal contribution], Run Wang, Mert D. Pesé.  
 *BMVC 2026*
 
 **[Distilling Vision-Language Models for Robust Traffic Sign Perception in Autonomous Vehicles](https://mpese.com/publication/mohajeransari-2026-distilling/)**  
@@ -73,7 +79,7 @@ David Fernandez, **Pedram MohajerAnsari**, Cigdem Kokenoz, Amir Salarpour, Bing 
 *CVPR-AdvML 2026*
 
 **[SASA: Sequence-Aware Shadow Attacks via Attention Alignment for Traffic Sign Recognition](https://mpese.com/publication/salarpour-2026-sasa/)**  
-Amir Salarpour\*, **Pedram MohajerAnsari**\*, David Fernandez, Mert D. Pesé.  
+Amir Salarpour\* [equal contribution], **Pedram MohajerAnsari**\* [equal contribution], David Fernandez, Mert D. Pesé.  
 *CVPR-AdvML 2026*
 
 **[Auditing Traffic-Sign Robustness via DDIM Inversion: Do Diffusion Latents Preserve Shadow Attacks?](https://mpese.com/publication/mcentarffer-2026-auditing/)**  
@@ -107,11 +113,11 @@ David Fernandez, **Pedram MohajerAnsari**, Amir Salarpour, Long Cheng, Abolfazl 
 *CVPR-AdvML 2025*
 
 **[Forensic Reconstruction of Traffic Incidents: A Vision-Language Model Framework for Post-Incident Forensic Analysis](https://scholar.google.com/scholar?q=%22Forensic%20Reconstruction%20of%20Traffic%20Incidents%3A%20A%20Vision-Language%20Model%20Framework%20for%20Post-Incident%20Forensic%20Analysis%22)**  
-David Fernandez*, **Pedram MohajerAnsari***, Amir Salarpour, Cigdem Kokenoz, Bing Li, Richard Brooks, Mert D. Pesé.  
+David Fernandez\* [equal contribution], **Pedram MohajerAnsari**\* [equal contribution], Amir Salarpour, Cigdem Kokenoz, Bing Li, Richard Brooks, Mert D. Pesé.  
 *IEEE MultiMedia 2025*
 
 **[Avoiding the Crash: A Vision-Language Model Evaluation of Critical Traffic Scenarios](https://mpese.com/publication/fernandez-2025-avoiding/)**  
-David Fernandez*, **Pedram MohajerAnsari***, Amir Salarpour, Mert D. Pesé.  
+David Fernandez\* [equal contribution], **Pedram MohajerAnsari**\* [equal contribution], Amir Salarpour, Mert D. Pesé.  
 *SAE Technical Paper 2025 · Best Paper*
 
 **[Beyond the Glow: Understanding Luminescent Marker Behavior Against AV Perception Systems](https://mpese.com/publication/mitra-2025-beyond/)**  
@@ -133,11 +139,11 @@ Mohammad Saeid, Amir Salarpour, **Pedram MohajerAnsari**.
 ## 2024
 
 **[WIP: A First Look At Employing Large Multimodal Models Against Autonomous Vehicle Attacks](https://mpese.com/publication/aldeen-2024-wip/)**  
-Mohammed Aldeen\*, **Pedram MohajerAnsari**\*, Jin Ma, Mashrur Chowdhury, Long Cheng, Mert D. Pesé.  
+Mohammed Aldeen\* [equal contribution], **Pedram MohajerAnsari**\* [equal contribution], Jin Ma, Mashrur Chowdhury, Long Cheng, Mert D. Pesé.  
 *VehicleSec 2024*
 
 **[An Initial Exploration of Employing Large Multimodal Models in Defending Against Autonomous Vehicles Attacks](https://mpese.com/publication/aldeen-2024-initial/)**  
-Mohammed Aldeen\*, **Pedram MohajerAnsari**\*, Jin Ma, Mashrur Chowdhury, Long Cheng, Mert D. Pesé.  
+Mohammed Aldeen\* [equal contribution], **Pedram MohajerAnsari**\* [equal contribution], Jin Ma, Mashrur Chowdhury, Long Cheng, Mert D. Pesé.  
 *IEEE IV 2024*
 
 **[Achieving the Safety and Security of the End-to-End AV Pipeline](https://mpese.com/publication/curran-2023-achieving/)**  

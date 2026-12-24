@@ -86,6 +86,8 @@ nav_order: 3
 
 ## Reviewing
 
+- Reviewer, IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2027.
+
 - IEEE Robotics and Automation Letters (RA-L), 2026
 - IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026
 - British Machine Vision Conference (BMVC), 2026
